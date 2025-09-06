@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IdeaVault
 
-## Getting Started
+[![Live Demo](https://img.shields.io/badge/demo-live-green)](https://valai.netlify.app/)  
+[![Last Commit](https://img.shields.io/github/last-commit/Navidreza80/IdeaVault)]  
+[![License](https://img.shields.io/github/license/Navidreza80/IdeaVault)]  
 
-First, run the development server:
+**IdeaVault** helps you validate your startup ideas and gives actionable tips for your business — all in one sleek app!
+
+---
+
+https://github.com/user-attachments/assets/39297c0c-15d8-47e0-a2a6-947b08412094
+*Video*
+<img width="1898" height="927" alt="image" src="https://github.com/user-attachments/assets/6afbcb76-c231-4721-bd01-df028013f696" />
+*Hero section*
+---
+
+##  Live Demo
+
+Experience it here: **[valai.netlify.app](https://valai.netlify.app/)**
+
+---
+
+##  What It Does
+
+- Lets users **validate startup ideas** quickly and effectively  
+- Offers personalized **tips and recommendations** for idea improvement  
+- Features a clean, **responsive design** powered by intuitive animations and UI
+
+---
+
+##  Technology Stack
+
+- **Framework**: Next.js (TypeScript)  
+- **Styling**: Tailwind CSS  
+- **Animations**: Framer Motion  
+- **API Integration**: OpenRouter API (for AI-generated feedback)  
+- **Optimized Build & Font Loading**: Built with create-next-app and leveraging `next/font` (Geist)
+
+---
+
+##  Installation & Development
 
 ```bash
+git clone https://github.com/Navidreza80/IdeaVault.git
+cd IdeaVault
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then navigate to http://localhost:3000/ to explore locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Feature           | Description                                     |
+| ----------------- | ----------------------------------------------- |
+| **Live Demo**     | Try the app directly via the Netlify link above |
+| **Responsive UI** | Fully responsive with smooth animations         |
+| **Fast Setup**    | Based on Next.js boilerplate for quick spin-up  |
+| **AI Feedback**   | Powered by an external API for idea validation  |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+# Contact & Feedback
 
-To learn more about Next.js, take a look at the following resources:
+I’d love to hear from you! Feel free to reach out via GitHub, my LinkedIn, or email.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Thanks for checking out IdeaVault, happy innovating!
